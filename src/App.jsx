@@ -1,5 +1,6 @@
 import React, { useState } from "react";
 import "./App.css";
+import Cart from "./components/Cart";
 
 function BookCollectionManager() {
   const [books, setBooks] = useState([]);
@@ -78,6 +79,7 @@ function BookCollectionManager() {
           </ol>
         )}
       </div>
+      <Cart/>
     </div>
   );
 }
